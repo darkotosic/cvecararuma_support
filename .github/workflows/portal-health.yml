@@ -1,0 +1,35 @@
+name: LOTOS Portal Health
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lotos-portal-health
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Monitor public URLs
+        env:
+          GIFT_INDEXABLE: ${{ vars.GIFT_INDEXABLE }}
+        run: |
+          set -o pipefail
+          if [ "$GIFT_INDEXABLE" = "true" ]; then
+            node scripts/monitor.mjs | tee monitor.txt
+          else
+            node scripts/monitor.mjs --allow-gift-noindex | tee monitor.txt
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lotos-health-${{ github.run_number }}
+          path: monitor.txt
+          retention-days: 30

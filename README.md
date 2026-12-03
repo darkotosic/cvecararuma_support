@@ -38,3 +38,6 @@ Cloudflare Pages > Deployments > poslednji poznati ispravan production deploymen
 
 ## Cloudflare Workers Static Assets (alternativa za Pages)
 Postojeći Worker: cvecararuma-support. Root /, branch main, build: node scripts/build.mjs care, deploy: npx wrangler deploy. Za drugi Worker cvecararuma-support-gift: build node scripts/build.mjs gift, deploy npx wrangler deploy --env gift. Isključiti preview builds. Build variables: SITE_URL=https://<tačan workers.dev hostname>, INDEXABLE=false, NODE_VERSION=22. Ne koristiti runtime variables. Nakon pregleda, INDEXABLE=true samo u produkciji. Wrangler konfiguracija definiše statičke direktorijume i 404. Ne menjati glavni sajt.
+
+## V1.1
+Operativni plan: [Growth V1.1](docs/GROWTH-V11.md). Kampanje: [14 dana](marketing/social-14-days.md), [Google Ads](marketing/ads-search.md). Dodatni sadržaj i generator čestitki zahtevaju CONTENT_V11_APPROVED=true posle uredničkog pregleda. npm test uključuje prošireni build i monitor fixtures; npm run monitor proverava javne URL-ove. GitHub Actions LOTOS Portal Health na 6 sati.
