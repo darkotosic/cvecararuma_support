@@ -1,0 +1,21 @@
+name: Marketing bridge readiness
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lotos-marketing-bridge
+  cancel-in-progress: false
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node marketing-agent/bridge.mjs --test
+      - run: node marketing-agent/bridge.mjs
+        env:
+          MARKETING_BRIDGE_TOKEN: ${{ secrets.MARKETING_BRIDGE_TOKEN }}
