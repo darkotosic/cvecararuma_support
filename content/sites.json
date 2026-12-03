@@ -1,0 +1,132 @@
+{
+  "care": {
+    "name": "Cvetni vodič",
+    "headline": "Neka cveće duže bude deo vašeg dana.",
+    "desc": "Praktični saveti za održavanje rezanog cveća i aranžmana.",
+    "source": "cvetni_vodic",
+    "articles": [
+      [
+        "nega-buketa",
+        "Kako da buket duže ostane svež",
+        "Rutina nege buketa kod kuće.",
+        [
+          [
+            "Pripremite vazu",
+            "Operite vazu, uklonite listove koji bi bili potopljeni i čistim oštrim alatom skratite stabljike. Dodajte hranu za rezano cveće prema uputstvu na pakovanju."
+          ],
+          [
+            "Svakodnevna rutina",
+            "Proverite nivo i bistrinu vode. Kada se zamuti, operite vazu i zamenite vodu. Uklonite uvele delove i proverite da li su stabljike u vodi."
+          ],
+          [
+            "Izaberite mesto",
+            "Izbegavajte direktno sunce, radijator i činiju sa zrelim voćem. Trajnost zavisi od vrste, početne svežine i uslova u prostoriji."
+          ]
+        ]
+      ],
+      [
+        "ruze-u-vazi",
+        "Kako negovati ruže u vazi",
+        "Priprema ruža i šta raditi ako počnu da venu.",
+        [
+          [
+            "Priprema",
+            "Izaberite stabilnu vazu i skinite listove ispod nivoa vode. Skratite donji deo stabljike čistim makazama, bez gnječenja."
+          ],
+          [
+            "Kada ruža klone",
+            "Proverite vodu, temperaturu i stanje stabljike. Ponovo skratite stabljiku i stavite u čistu vodu; oporavak nije zagarantovan."
+          ],
+          [
+            "Šta izbegavati",
+            "Nemojte dodavati nasumične kućne mešavine niti povećavati dozu hrane za cveće. Različite vrste imaju različite potrebe."
+          ]
+        ]
+      ],
+      [
+        "cvetna-kutija",
+        "Održavanje cvetnih kutija i korpi",
+        "Kako prepoznati način održavanja aranžmana.",
+        [
+          [
+            "Proverite tip podloge",
+            "Neki aranžmani imaju floristički sunđer, drugi posudu sa vodom ili suvo cveće. Pitajte cvećaru koja je tehnika korišćena pre zalivanja."
+          ],
+          [
+            "Ako je podloga vlažna",
+            "Proveravajte vlažnost i pažljivo dodajte malo vode na dostupno mesto ako je to preporučeno. Ne natapajte dekorativnu ambalažu."
+          ],
+          [
+            "Transport",
+            "Nosite kutiju uspravno i pridržavajte dno. Kada aranžman uvene, razdvojite materijale prema lokalnim pravilima odlaganja."
+          ]
+        ]
+      ]
+    ]
+  },
+  "gift": {
+    "name": "Poklon inspiracija",
+    "headline": "Pažnja koja ima lično značenje.",
+    "desc": "Ideje za posebne prilike, poruke i planer budžeta za poklone.",
+    "source": "poklon_inspiracija",
+    "articles": [
+      [
+        "rodjendan",
+        "Kako izabrati cveće za rođendan",
+        "Izbor prema osobi, okolnostima i budžetu.",
+        [
+          [
+            "Pođite od osobe",
+            "Razmislite o omiljenim bojama i o tome da li osoba voli upadljive ili nenametljive poklone. Ako niste sigurni, kombinacija dve skladne boje je jednostavan početak."
+          ],
+          [
+            "Praktična strana",
+            "Za osobu na poslu birajte format koji se lako prenosi. Ako primalac nema vazu, pitajte za aranžman u sopstvenoj posudi. Odvojite budžet za dostavu."
+          ],
+          [
+            "Primeri poruka",
+            "Za prijatelja: Srećan rođendan, neka ti današnji dan donese mnogo razloga za osmeh. Za koleginicu ili kolegu: Želimo vam mnogo zdravlja, radosti i uspeha."
+          ]
+        ]
+      ],
+      [
+        "godisnjica",
+        "Cveće za godišnjicu: od ideje do poruke",
+        "Kako povezati poklon sa zajedničkom uspomenom.",
+        [
+          [
+            "Lična simbolika",
+            "Umesto strogih pravila o značenju boja, izaberite cvet ili nijansu koja vas podseća na zajednički trenutak."
+          ],
+          [
+            "Planiranje",
+            "Odredite datum, okvir budžeta i mesto uručenja. Ako je termin presudan, tražite potvrdu pre pravljenja drugih planova."
+          ],
+          [
+            "Primeri poruka",
+            "Hvala ti za sve male trenutke koji čine našu veliku priču. Ili: Još jedna godina zajedničkih uspomena, i radujem se svakoj sledećoj."
+          ]
+        ]
+      ],
+      [
+        "poslovni-poklon",
+        "Cvetni poklon za poslovne prilike",
+        "Pristojan gest zahvalnosti bez preterivanja.",
+        [
+          [
+            "Povod i odnos",
+            "Za zahvalnost nakon saradnje ili čestitku povodom jubileja birajte uredan, nenametljiv aranžman. Proverite pravila primaoca o prihvatanju poklona."
+          ],
+          [
+            "Organizacija",
+            "Proverite radno vreme, prijemnu adresu i osobu koja može preuzeti poklon. Ako više kolega učestvuje, prethodno dogovorite budžet."
+          ],
+          [
+            "Primeri poruka",
+            "Hvala na profesionalnoj i uspešnoj saradnji. Želimo vam mnogo uspeha u budućem radu. Za jubilej: Srdačne čestitke povodom ovog važnog datuma."
+          ]
+        ]
+      ]
+    ]
+  }
+}
