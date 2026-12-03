@@ -1,0 +1,13 @@
+{
+  "mode": "SHADOW",
+  "killSwitch": false,
+  "paidExecutionEnabled": false,
+  "limits": {
+    "dailyAdsMinor": 0,
+    "trialAdsMinor": 0,
+    "dailyAiMinor": 0
+  },
+  "timezone": "Europe/Belgrade",
+  "currency": "RSD",
+  "maxOrganicPostsPerChannelPerDay": 1
+}
