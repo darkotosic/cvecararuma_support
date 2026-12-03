@@ -35,3 +35,6 @@ Menjati content/sites.json. Svaki tekst mora imati stvarnu korisnost, ljudsku pr
 
 ## Rollback
 Cloudflare Pages > Deployments > poslednji poznati ispravan production deployment > Rollback. U Git-u revert problematičnog commita (bez force push).
+
+## Cloudflare Workers Static Assets (alternativa za Pages)
+Postojeći Worker: cvecararuma-support. Root /, branch main, build: node scripts/build.mjs care, deploy: npx wrangler deploy. Za drugi Worker cvecararuma-support-gift: build node scripts/build.mjs gift, deploy npx wrangler deploy --env gift. Isključiti preview builds. Build variables: SITE_URL=https://<tačan workers.dev hostname>, INDEXABLE=false, NODE_VERSION=22. Ne koristiti runtime variables. Nakon pregleda, INDEXABLE=true samo u produkciji. Wrangler konfiguracija definiše statičke direktorijume i 404. Ne menjati glavni sajt.

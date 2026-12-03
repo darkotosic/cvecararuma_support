@@ -1,0 +1,23 @@
+{
+  "name": "cvecararuma-support",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist/care",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "env": {
+    "gift": {
+      "name": "cvecararuma-support-gift",
+      "workers_dev": true,
+      "preview_urls": false,
+      "assets": {
+        "directory": "./dist/gift",
+        "not_found_handling": "404-page",
+        "html_handling": "auto-trailing-slash"
+      }
+    }
+  }
+}
